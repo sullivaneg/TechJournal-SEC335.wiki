@@ -21,3 +21,10 @@ This course will take students through the incident handling process. Today’s 
 > [[Activity 1.1 - Ethical Hacking Discussion Activity]]<br> 
 > [[Activity 1.2 Passive Recon Group Activity]]<br>
 > [[Assignment 1.2 - Google Remote Desktop Access ]]<br>
+
+## Module 2: Active Recon
+> [[Week 2 Notes]]<br>
+> [[Activity 2.1: Host Discovery]]<br>
+> [[Assignment 2.1: Port Scanning 1]]<br>
+> [[Assignment 2.2: Port Scanning 2]]
+
