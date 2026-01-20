@@ -17,7 +17,7 @@ This course will take students through the incident handling process. Today’s 
 
 # Tech Lab Journals
 ## Module 1: Passive Recon       
-> [[Week 1 Notes]]</br>    
-> [[Activity 1.1 - Ethical Hacking Discussion Activity]]</br> 
-> [[Activity 1.2 Passive Recon Group Activity]]</br>
-> [[Assignment 1.2 - Google Remote Desktop Access ]]</br>
+> [[Week 1 Notes]]<br>    
+> [[Activity 1.1 - Ethical Hacking Discussion Activity]]<br> 
+> [[Activity 1.2 Passive Recon Group Activity]]<br>
+> [[Assignment 1.2 - Google Remote Desktop Access ]]<br>
