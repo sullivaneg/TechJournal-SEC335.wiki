@@ -15,7 +15,7 @@ Now, do the same thing with fping.  Investigate the switches that allow you to p
 
 # nmap
 1. Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  Execute nmap with this exercise.  Capture traffic on eth0 using Wireshark.  Provide a screenshot of your wireshark output.<br>
-> ```nmap -sn 10.0.15.21
+> ```nmap -sn 10.0.15.21```
 2.  Closely examine What destination ports and protocols were used in the use case?  What observations do you have when comparing this to the ping and fping tests?
 
 
