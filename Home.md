@@ -19,7 +19,7 @@ This course will take students through the incident handling process. Today’s 
 ## Module 1: Passive Recon       
 > [[Week 1 Notes]]<br>
 > [[Activity 1.2 Passive Recon Group Activity]]<br>
-> [[Assignment 1.1 - Rules of Engagement]]
+> [[Assignment 1.1 - Rules of Engagement]]<br>
 > [[Assignment 1.2 - Google Remote Desktop Access ]]<br>
 
 ## Module 2: Active Recon
