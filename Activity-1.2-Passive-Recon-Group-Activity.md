@@ -45,7 +45,7 @@ ExifTool is an open-source tool for metadata extraction with support for several
 
 ## Resources for Google Hacking
 * [Google Hacking Database - Exploit DB](https://www.exploit-db.com/google-hacking-database/)
-* [Power searching with Google](http://www.powersearchingwithgoogle.com/course/aps/skills) 
+* [Power searching with Google](http://www.powersearchingwithgoogle.com/course/aps/skills)<br>
 Using some of these methods I found files about legal cases against our company as well as profiles for lawyers that represented them.
 
 ## Further Recon
