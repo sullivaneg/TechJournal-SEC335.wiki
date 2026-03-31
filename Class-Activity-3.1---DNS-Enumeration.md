@@ -18,6 +18,8 @@
 
 <img width="692" height="111" alt="image" src="https://github.com/user-attachments/assets/2305b6e0-c118-450b-8f36-20fd40258ebe" /><br>
 
+# Deliverable 6
+<img width="960" height="277" alt="image" src="https://github.com/user-attachments/assets/ee389aaa-5090-4485-9a3f-4515c6000fe1" />
 
 
 ***
