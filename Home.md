@@ -28,3 +28,37 @@ This course will take students through the incident handling process. Today’s 
 > [[Assignment 2.1: Port Scanning 1]]<br>
 > [[Assignment 2.2: Port Scanning 2]]
 
+# Module 3: DNS
+> [[Class Activity 3.1 - DNS Enumeration]]<br>
+> [[Assignment 3.1 - Powershell and DNS ]]<br>
+> [[Assignment 3.2 - DNS uses TCP and UDP]]<br>
+
+# Module 4: Manual Vulnerability Detection
+> [[Week 4 Notes]]<br>
+> [[Activity 4.1 - Exploiting Cupcake]]<br>
+
+# Module 5: Password Guessing
+> [[Lab 5.1: Password-Guessing]]<br>
+
+# Module 6: Password Cracking
+> [[Week 6 Notes]]<br>
+> [[Activity 6.0 Pre-Lab Password Cracking]]<br>
+> [[Activity 6.1 Password Cracking - Linux]]<br>
+> [[SEC335-Quiz1]]<br>
+
+# Module 7: Exploiting Pippin - File Upload Vulnerabilities, WebShells, and Database
+> [[Lab 7.1 - Exploiting Pippin]]<br>
+> [[Assignment 7.1 Webshells]]<br>
+
+# Module 8: Reverse Shells
+> [[Class Activity 8.1 - Weevely]]<br>
+> [[Class Activity 8.2 - Reverse Shells]]<br>
+
+# Module 9: SQLi and Exploiting Gloin
+> [[Week 9 Notes]]<br>
+> [[Class Activity 9.1 SQLi Review]]<br>
+> [[Lab 9.2 - Exploiting Gloin]]<br>]
+
+# Module 10: Permission Errors and Exploiting Nancurinir
+> [[Class Activity 10.1 - Linux - Permission Vulnerabilities]]<br>
+> [[Lab 10.2 - Exploiting Nancurinir]]<br>
