@@ -115,4 +115,3 @@ I'm going to use Hydra.
 4. Cracking Samwise<br>
 `hydra -l samwise.gamgee -P samwise-mangled.txt -t 3 10.0.5.21 ssh`
     > <details><summary>Password</summary><img width="815" height="288" alt="image" src="https://github.com/user-attachments/assets/b29e059b-77f5-42af-954f-446ed41c315f" /></details>
-
