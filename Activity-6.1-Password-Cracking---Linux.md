@@ -81,3 +81,6 @@ galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUp
     * `John --wordlist=shortened-password-list.txt unshadow.txt`
     > <details><summary>Passwords</summary>OH! So they were all name-related passwords, and my results were pretty immediate<br><img width="736" height="244" alt="Screenshot 2026-04-08 at 2 35 41 PM" src="https://github.com/user-attachments/assets/0883dd4a-f67d-48d2-88c9-a4a50de5ea07" /></details>
 
+## Reverse Engineering
+     > <details><summary>Results</summary><img width="734" height="193" alt="Screenshot 2026-04-08 at 3 31 16 PM" src="https://github.com/user-attachments/assets/e3d0b03f-639b-43b9-816d-2b64f18969e4" /></details>
+
