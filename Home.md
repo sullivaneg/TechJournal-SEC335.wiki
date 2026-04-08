@@ -42,7 +42,6 @@ This course will take students through the incident handling process. Today’s 
 
 # Module 6: Password Cracking
 > [[Week 6 Notes]]<br>
-> [[Activity 6.0 Pre-Lab Password Cracking]]<br>
 > [[Activity 6.1 Password Cracking - Linux]]<br>
 > [[SEC335-Quiz1]]<br>
 
