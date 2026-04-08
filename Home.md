@@ -43,7 +43,7 @@ This course will take students through the incident handling process. Today’s 
 # Module 6: Password Cracking
 > [[Week 6 Notes]]<br>
 > [[Activity 6.1 Password Cracking - Linux]]<br>
-> [[SEC335-Quiz1]]<br>
+> SEC335-Quiz1<br>
 
 # Module 7: Exploiting Pippin - File Upload Vulnerabilities, WebShells, and Database
 > [[Lab 7.1 - Exploiting Pippin]]<br>
