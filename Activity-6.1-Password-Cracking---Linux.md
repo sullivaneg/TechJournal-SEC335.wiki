@@ -90,4 +90,20 @@ galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUp
 <details><summary>Passwords</summary><img width="1113" height="100" alt="Screenshot 2026-04-08 at 3 35 35 PM" src="https://github.com/user-attachments/assets/8ce21455-978a-4504-a0f9-cfb9602bb8a1" /></details>
 
 # Updated List of Passwords
-<details><summary
+<details><summary>Passwords</summary>
+
+| Username | Password | IP Address | Service | Sudo User? |
+| :---- | :---- | :---- | :---- | :---- |
+| bilbo | Rivendell107 | 10.0.5.21/admin | http |  |
+| pippin | adminPippin | 10.0.5.21/admin | http |  |
+| frodo | 1Brandywine | 10.0.5.21/admin | http |  |
+| samwise | RosieRosie | 10.0.5.21/admin | http |  |
+| bilbo.baggins | Frodo2013 | 10.0.5.21 | SSH | No |
+| peregrin.took | 28Peregrin | 10.0.5.21 | SSH | Yes |
+| frodo.baggins | Strider2020 | 10.0.5.21 | SSH | No |
+| samwise.gamgee | Mallorn79 | 10.0.5.21 | SSH | No |
+| gandalf.grey | gandalfrockyou | 10.0.5.21 | SSH | No |
+| boromir | BoRomir2000Z | 10.0.5.21 | SSH | No |
+| galadriel | galadrielarwen111 | 10.0.5.21 | SSH | No |
+
+</details>
