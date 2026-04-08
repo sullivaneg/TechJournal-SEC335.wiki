@@ -81,6 +81,13 @@ galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUp
     * `John --wordlist=shortened-password-list.txt unshadow.txt`
     > <details><summary>Passwords</summary>OH! So they were all name-related passwords, and my results were pretty immediate<br><img width="736" height="244" alt="Screenshot 2026-04-08 at 2 35 41 PM" src="https://github.com/user-attachments/assets/0883dd4a-f67d-48d2-88c9-a4a50de5ea07" /></details>
 
-## Reverse Engineering
-     > <details><summary>Results</summary><img width="734" height="193" alt="Screenshot 2026-04-08 at 3 31 16 PM" src="https://github.com/user-attachments/assets/e3d0b03f-639b-43b9-816d-2b64f18969e4" /></details>
+## Reverse Engineering    
 
+<details><summary>Results</summary><img width="734" height="193" alt="Screenshot 2026-04-08 at 3 31 16 PM" src="https://github.com/user-attachments/assets/e3d0b03f-639b-43b9-816d-2b64f18969e4" /></details>
+
+## Hashcat
+`hash cat -m 1800 -a 0 -o cracked.txt unshadow.txt shortened-password-list.txt`
+<details><summary>Passwords</summary><img width="1113" height="100" alt="Screenshot 2026-04-08 at 3 35 35 PM" src="https://github.com/user-attachments/assets/8ce21455-978a-4504-a0f9-cfb9602bb8a1" /></details>
+
+# Updated List of Passwords
+<details><summary
