@@ -25,5 +25,7 @@ Follow this [GUIDE](https://medium.com/@hackmyth24/fixing-weevely-on-kali-linux-
 <img width="845" height="573" alt="Screenshot 2026-04-08 at 11 20 16 PM" src="https://github.com/user-attachments/assets/81dca6f1-908b-4b66-869c-b3f70afef6f6" /><br>
 
 
-
+***
+# Reflection
+This lab was fairly straightforward. I didn't have any issues. I had been thinking as we used webshells that there had to be a less exposing way so now my question has been answered!
 
