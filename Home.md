@@ -47,7 +47,7 @@ This course will take students through the incident handling process. Today’s 
 
 # Module 7: Exploiting Pippin - File Upload Vulnerabilities, WebShells, and Database
 > [[Lab 7.1 - Exploiting Pippin]]<br>
-> [[Assignment 7.1 Webshells]]<br>
+> Assignment 7.1 Webshells<br>
 
 # Module 8: Reverse Shells
 > [[Class Activity 8.1 - Weevely]]<br>
