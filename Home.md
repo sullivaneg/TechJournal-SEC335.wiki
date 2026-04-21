@@ -56,7 +56,7 @@ This course will take students through the incident handling process. Today’s 
 # Module 9: SQLi and Exploiting Gloin
 > [[Week 9 Notes]]<br>
 > [[Class Activity 9.1 SQLi Review]]<br>
-> [[Lab 9.2 - Exploiting Gloin]]<br>]
+> [[Lab 9.2 - Exploiting Gloin]]<br>
 
 # Module 10: Permission Errors and Exploiting Nancurinir
 > [[Class Activity 10.1 - Linux - Permission Vulnerabilities]]<br>
