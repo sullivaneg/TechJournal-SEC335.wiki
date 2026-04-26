@@ -61,3 +61,7 @@ This course will take students through the incident handling process. Today’s 
 # Module 10: Permission Errors and Exploiting Nancurinir
 > [[Class Activity 10.1 - Linux - Permission Vulnerabilities]]<br>
 > [[Lab 10.2 - Exploiting Nancurinir]]<br>
+
+# Module 11: The Metasploit Framework and the Final Pentest
+> [[Class Activity 11.1 - The Metasploit Framework]]<br>
+> [[Final Pentest Report]]
