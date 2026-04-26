@@ -21,7 +21,7 @@ The Custom Wordlist Generator(cewl) included in Kali, crawls websites and create
 
 1. Reading the Documentation
     * [Documentation](https://www.kali.org/tools/cewl/)<br>
-<img width="836" height="280" alt="image" src="https://github.com/user-attachments/assets/f8156980-f235-49c6-b8e0-e45b8c8b6d78" />
+<img width="836" height="280" alt="image" src="https://github.com/user-attachments/assets/f8156980-f235-49c6-b8e0-e45b8c8b6d78" /><br>
     * -w to write to a file
     * -d is depth (default is 2)
 2. `cewl http://10.0.5.21/bios/frodo -d 2 -w frodo.txt`<br>
@@ -55,7 +55,7 @@ The Custom Wordlist Generator(cewl) included in Kali, crawls websites and create
         * I don't see the point of allowing duplicates
         * Since I customized my wordlist I don't think an acronym has any shot of being the password used
         * 
-`rsmangler --file bilbo.txt --output biblo-mangled.txt -m 9 -x 12  -e -i --allow-duplicates --a -s
+`rsmangler --file bilbo.txt --output biblo-mangled.txt -m 9 -x 12  -e -i --allow-duplicates --a -s`
 
 ## Dirb
 `dirb http://10.0.5.21`
